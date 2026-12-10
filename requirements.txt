@@ -1,0 +1,8 @@
+streamlit
+pandas
+plotly
+openpyxl
+langchain
+langchain-core
+langchain-groq
+python-dotenv
